@@ -1,0 +1,25 @@
+.userInfoPage {
+	color: darkcyan;
+}
+
+.userInfoPage__wrapper {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.userInfoPage__text {
+	margin: 0;
+}
+
+.userInfoPage__name {
+	margin: 0;
+	font-weight: 700;
+}
+
+.userInfoPage__description {
+	margin: 0;
+	padding: 0 0 15px;
+	border-bottom: 1px solid gray ;
+}
+
